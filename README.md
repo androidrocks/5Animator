@@ -5,9 +5,11 @@ i will be changing the name soon cuz the name is bad right now
 Because its a acronym of HTML5 Animator
 
 THANKS FOR LISTENING
-
+Characters
 <img width="219" height="348" alt="Screenshot 2026-12-27 201653" src="https://github.com/user-attachments/assets/f01f245e-e826-467c-b722-d8812871119f" />
+Props
 <img width="232" height="457" alt="Screenshot 2026-12-27 201643" src="https://github.com/user-attachments/assets/d4d61300-415e-4fcd-a6c7-4584ba613e81" />
+
 <img width="218" height="467" alt="Screenshot 2026-12-27 201636" src="https://github.com/user-attachments/assets/ec96ad4c-2f2a-462b-8c18-094926a05637" />
 <img width="1906" height="944" alt="Screenshot 2026-12-27 201445" src="https://github.com/user-attachments/assets/471de5de-187d-4c27-b2eb-0f5ae8df57c4" />
 <img width="1906" height="946" alt="Screenshot 2026-12-27 201434" src="https://github.com/user-attachments/assets/a6bfc0e1-ee47-41a1-8b94-adf2f0a9f17e" />
